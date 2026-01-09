@@ -1,0 +1,16 @@
+{
+    "cardNo": "RP-778899",
+    "balance": 480,
+    "history": [
+        {
+            "date": "2026-01-05",
+            "station": "Agargaon",
+            "fare": 40
+        },
+        {
+            "date": "2026-01-03",
+            "station": "Motijheel",
+            "fare": 100
+        }
+    ]
+}

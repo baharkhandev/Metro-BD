@@ -1,0 +1,126 @@
+{
+    "uttara_to_motijheel": [
+        {
+            "station": "Uttara North",
+            "last_train": "09:30 PM"
+        },
+        {
+            "station": "Uttara Center",
+            "last_train": "09:33 PM"
+        },
+        {
+            "station": "Uttara South",
+            "last_train": "09:36 PM"
+        },
+        {
+            "station": "Pallabi",
+            "last_train": "09:41 PM"
+        },
+        {
+            "station": "Mirpur-11",
+            "last_train": "09:44 PM"
+        },
+        {
+            "station": "Mirpur-10",
+            "last_train": "09:47 PM"
+        },
+        {
+            "station": "Kazipara",
+            "last_train": "09:50 PM"
+        },
+        {
+            "station": "Shewrapara",
+            "last_train": "09:53 PM"
+        },
+        {
+            "station": "Agargaon",
+            "last_train": "09:57 PM"
+        },
+        {
+            "station": "Farmgate",
+            "last_train": "10:01 PM"
+        },
+        {
+            "station": "Karwan Bazar",
+            "last_train": "10:05 PM"
+        },
+        {
+            "station": "Shahbag",
+            "last_train": "10:09 PM"
+        },
+        {
+            "station": "Dhaka University",
+            "last_train": "10:12 PM"
+        },
+        {
+            "station": "Bangladesh Secretariat",
+            "last_train": "10:15 PM"
+        },
+        {
+            "station": "Motijheel",
+            "last_train": "10:20 PM"
+        }
+    ],
+    "motijheel_to_uttara": [
+        {
+            "station": "Motijheel",
+            "last_train": "10:10 PM"
+        },
+        {
+            "station": "Bangladesh Secretariat",
+            "last_train": "10:14 PM"
+        },
+        {
+            "station": "Dhaka University",
+            "last_train": "10:17 PM"
+        },
+        {
+            "station": "Shahbag",
+            "last_train": "10:21 PM"
+        },
+        {
+            "station": "Karwan Bazar",
+            "last_train": "10:25 PM"
+        },
+        {
+            "station": "Farmgate",
+            "last_train": "10:29 PM"
+        },
+        {
+            "station": "Agargaon",
+            "last_train": "10:33 PM"
+        },
+        {
+            "station": "Shewrapara",
+            "last_train": "10:36 PM"
+        },
+        {
+            "station": "Kazipara",
+            "last_train": "10:39 PM"
+        },
+        {
+            "station": "Mirpur-10",
+            "last_train": "10:42 PM"
+        },
+        {
+            "station": "Mirpur-11",
+            "last_train": "10:45 PM"
+        },
+        {
+            "station": "Pallabi",
+            "last_train": "10:48 PM"
+        },
+        {
+            "station": "Uttara South",
+            "last_train": "10:52 PM"
+        },
+        {
+            "station": "Uttara Center",
+            "last_train": "10:55 PM"
+        },
+        {
+            "station": "Uttara North",
+            "last_train": "11:00 PM"
+        }
+    ]
+}
