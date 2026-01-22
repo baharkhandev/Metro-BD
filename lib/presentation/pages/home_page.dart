@@ -4,6 +4,7 @@ import '../../core/theme/app_colors.dart';
 import '../widgets/fare_panel.dart';
 import '../widgets/nfc_connect_panel.dart';
 import '../widgets/schedule_panel.dart';
+import '../widgets/atm_panel.dart';
 
 class HomePage extends ConsumerWidget {
   const HomePage({super.key});
@@ -28,6 +29,8 @@ class HomePage extends ConsumerWidget {
               FarePanel(),
               SizedBox(height: 10),
               SchedulePanel(),
+              SizedBox(height: 10),
+              ATMPanel(),
               SizedBox(height: 20),
             ],
           ),

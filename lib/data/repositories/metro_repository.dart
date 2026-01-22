@@ -76,4 +76,16 @@ class MetroRepository {
 
     return routes;
   }
+
+  Future<List<String>> getATMs(String stationName) async {
+    final String response =
+        await rootBundle.loadString('assets/data/atms.json');
+    final Map<String, dynamic> data = json.decode(response);
+
+    if (data.containsKey(stationName)) {
+      return List<String>.from(data[stationName]);
+    } else {
+      return [];
+    }
+  }
 }

@@ -4,6 +4,7 @@ import '../../core/theme/app_colors.dart';
 import 'scan_page.dart';
 import 'fare_page.dart';
 import 'schedule_page.dart';
+import 'atm_list_page.dart';
 
 class MainScreen extends StatefulWidget {
   const MainScreen({super.key});
@@ -20,6 +21,7 @@ class _MainScreenState extends State<MainScreen> {
     const FarePage(),
     const ScanPage(),
     const SchedulePage(),
+    const ATMListPage(),
   ];
 
   @override
@@ -35,6 +37,7 @@ class _MainScreenState extends State<MainScreen> {
             Icon(Icons.calculate, size: 30, color: Colors.white),
             Icon(Icons.nfc, size: 30, color: Colors.white),
             Icon(Icons.schedule, size: 30, color: Colors.white),
+            Icon(Icons.atm, size: 30, color: Colors.white),
           ],
           color: AppColors.primaryGreen,
           buttonBackgroundColor: AppColors.primaryGreen,

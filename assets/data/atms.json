@@ -1,0 +1,62 @@
+{
+    "Uttara North": [
+        "Dutch Bangla Bank ATM",
+        "Brac Bank ATM",
+        "City Bank ATM"
+    ],
+    "Uttara Center": [
+        "Islami Bank ATM",
+        "Dutch Bangla Bank ATM"
+    ],
+    "Uttara South": [
+        "Sonali Bank ATM",
+        "Pubali Bank ATM"
+    ],
+    "Pallabi": [
+        "Trust Bank ATM",
+        "Eastern Bank Ltd ATM"
+    ],
+    "Mirpur-11": [
+        "Dutch Bangla Bank ATM",
+        "UCB ATM"
+    ],
+    "Mirpur-10": [
+        "Brac Bank ATM",
+        "City Bank ATM",
+        "DBBL Fast Track"
+    ],
+    "Kazipara": [
+        "Dhaka Bank ATM"
+    ],
+    "Shewrapara": [
+        "Dutch Bangla Bank ATM"
+    ],
+    "Agargaon": [
+        "City Bank ATM",
+        "EBL ATM"
+    ],
+    "Farmgate": [
+        "Standard Chartered ATM",
+        "Dutch Bangla Bank ATM"
+    ],
+    "Karwan Bazar": [
+        "HSBC ATM",
+        "Brac Bank ATM"
+    ],
+    "Shahbag": [
+        "Sonali Bank ATM",
+        "Dutch Bangla Bank ATM"
+    ],
+    "Dhaka University": [
+        "Agrani Bank ATM",
+        "Janata Bank ATM"
+    ],
+    "Bangladesh Secretariat": [
+        "Sonali Bank ATM"
+    ],
+    "Motijheel": [
+        "Bangladesh Bank ATM",
+        "Dutch Bangla Bank ATM",
+        "Islami Bank ATM"
+    ]
+}
